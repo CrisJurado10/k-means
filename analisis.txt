@@ -1,0 +1,9 @@
+Análisis de Resultados: Clustering K-Means sobre el Dataset Iris
+
+Se aplicó el algoritmo K-Means al dataset "iris.csv" usando sus cuatro características numéricas para identificar agrupaciones naturales.
+
+Se utilizó el Método del Codo para determinar el número óptimo de clústeres. El gráfico WCSS mostró un claro punto de inflexión (codo) en K=3. Este valor se seleccionó como el número óptimo de clústeres.
+
+Se entrenó el modelo K-Means con K=3. La visualización de resultados (basada en 'petal.length' y 'petal.width') muestra tres clústeres bien definidos. El Clúster 1 está claramente aislado, mientras que los Clústeres 2 y 3 están más próximos entre sí pero siguen siendo distintos.
+
+El análisis K-Means fue exitoso. El modelo identificó de forma no supervisada la estructura de 3 grupos, la cual es consistente con las 3 especies de flores del dataset (Setosa, Versicolor, Virginica). El Clúster 1 corresponde a Setosa, mientras que los Clústeres 2 y 3 corresponden a Versicolor y Virginica.
